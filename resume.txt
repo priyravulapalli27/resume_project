@@ -1,0 +1,13 @@
+Asha Rao
+Professional Summary
+Computer science graduate interested in retail analytics.
+Technical Skills
+Excel, SQL, Python, Power BI
+Internship Experience
+Data Analyst Intern | Example Retail
+Checked weekly order totals in Excel and investigated discrepancies using SQL.
+Projects
+Inventory tracker
+Built a Power BI dashboard to flag items below their reorder level.
+Education
+B.Tech in Computer Science

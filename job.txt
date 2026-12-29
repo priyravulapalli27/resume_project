@@ -1,0 +1,3 @@
+Junior Data Analyst
+Use SQL and Excel to check weekly order data. Build Power BI dashboards.
+Write DAX measures and use Python for data cleaning.
